@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positioning Demo</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .box {
+            width: 150px;
+            height: 80px;
+            padding: 10px;
+            color: white;
+            text-align: center;
+        }
+
+        .static {
+            position: static;
+            background-color: #6c757d;
+        }
+
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 20px;
+            background-color: #0d6efd;
+        }
+
+        .parent {
+            position: relative;
+            height: 200px;
+            border: 2px dashed black;
+            margin-bottom: 30px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #198754;
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #dc3545;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0;
+            background-color: #fd7e14;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body class="container mt-5">
+
+    <h3 class="mb-4">CSS Positioning with Bootstrap 5</h3>
+
+    <div class="box static mb-3">
+        Static
+    </div>
+
+    <div class="box relative mb-5">
+        Relative
+    </div>
+
+    <div class="parent">
+        <div class="box absolute">
+            Absolute
+        </div>
+    </div>
+
+    <div class="sticky mb-5 text-white">
+        Sticky Header (Scroll Down)
+    </div>
+
+    <p style="height: 800px;">
+        Scroll down to see the fixed and sticky positions in action.
+    </p>
+
+    <div class="box fixed">
+        Fixed
+    </div>
+
+</body>
+</html>
